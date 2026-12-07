@@ -490,13 +490,13 @@ let
         sha512 = "pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==";
       };
     };
-    "tinyexec-1.5.0" = {
+    "tinyexec-1.5.1" = {
       name = "tinyexec";
       packageName = "tinyexec";
-      version = "1.5.0";
+      version = "1.5.1";
       src = fetchurl {
-        url = "https://registry.npmjs.org/tinyexec/-/tinyexec-1.5.0.tgz";
-        sha512 = "3ceVRkbEofk74zXCqiwhSlbxt62E8qveDnmC7Fn1d9FZ1cIgk1/fcZWzq+vBpWg+GRpQ8jbzDCFS/ZasEbkp6w==";
+        url = "https://registry.npmjs.org/tinyexec/-/tinyexec-1.5.1.tgz";
+        sha512 = "ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==";
       };
     };
     "universalify-2.0.1" = {
@@ -754,7 +754,7 @@ in
       sources."rc9-2.1.2"
       sources."readdirp-4.1.2"
       sources."source-map-js-1.3.0"
-      sources."tinyexec-1.5.0"
+      sources."tinyexec-1.5.1"
       sources."universalify-2.0.1"
       sources."vscode-jsonrpc-8.1.0"
       sources."vscode-languageserver-8.1.0"
