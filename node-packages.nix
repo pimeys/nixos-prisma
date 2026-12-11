@@ -22,13 +22,13 @@ let
         sha512 = "AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==";
       };
     };
-    "@babel/parser-7.29.18" = {
+    "@babel/parser-7.29.19" = {
       name = "_at_babel_slash_parser";
       packageName = "@babel/parser";
-      version = "7.29.18";
+      version = "7.29.19";
       src = fetchurl {
-        url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.18.tgz";
-        sha512 = "4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==";
+        url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.19.tgz";
+        sha512 = "zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==";
       };
     };
     "@babel/types-7.29.18" = {
@@ -265,13 +265,13 @@ let
         sha512 = "i6UzDscO/XfAcNYD75CfICkmfLedpyPDdozrLMmQc5ORaQcdMoc21OnlEylMIqI7U8eniKrPMxxtj8k0vhmJhA==";
       };
     };
-    "exsolve-1.2.0" = {
+    "exsolve-1.3.1" = {
       name = "exsolve";
       packageName = "exsolve";
-      version = "1.2.0";
+      version = "1.3.1";
       src = fetchurl {
-        url = "https://registry.npmjs.org/exsolve/-/exsolve-1.2.0.tgz";
-        sha512 = "h1pQPR9XoeSMdntRNCjyTznaume4UpfXrULBnlkZ2CUM/G5eSa+pBByGldO5uR8dxbPC+OuJXsPPNf+JZ81ADg==";
+        url = "https://registry.npmjs.org/exsolve/-/exsolve-1.3.1.tgz";
+        sha512 = "txD0+e6e5uj8ZIKtTgH4wl1ZuNgENMTx/LYtdUDZHUj0juUDGBJHG4NGL3hwoNNj362VGP6gI5KjkVniSqkm5g==";
       };
     };
     "fast-check-3.23.2" = {
@@ -301,13 +301,13 @@ let
         sha512 = "L5bGsVkxJbJgdnwyuheIunkGatUF/zssUoxxjACCseZYAVbaqdh9Tsmmlkl8vYan09H7sbvKt4pS8GqKLBrEzA==";
       };
     };
-    "giget-3.3.1" = {
+    "giget-3.3.2" = {
       name = "giget";
       packageName = "giget";
-      version = "3.3.1";
+      version = "3.3.2";
       src = fetchurl {
-        url = "https://registry.npmjs.org/giget/-/giget-3.3.1.tgz";
-        sha512 = "r+mvuDjrjMpsdw46Kmeydb8bdHm7wOKw8wNBtTndkjbPjgAp5oUJUxRE76wZFknxIPokfWvep2qSXK37aXE6zg==";
+        url = "https://registry.npmjs.org/giget/-/giget-3.3.2.tgz";
+        sha512 = "QvDrtEcSjwEUx0vzeY8TINwz3PVwAKs0xHYtHGSZfQ3V3ZMtUFFzW+ecUB4zB6a2ffHbXclNDafr/p/Z/kMUag==";
       };
     };
     "graceful-fs-4.2.12" = {
@@ -576,7 +576,7 @@ in
     dependencies = [
       sources."@babel/helper-string-parser-7.29.17"
       sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.18"
+      sources."@babel/parser-7.29.19"
       sources."@babel/types-7.29.18"
       sources."@prisma/config-7.9.0-dev.4"
       sources."@prisma/prisma-schema-wasm-7.8.0-6.3c6e192761c0362d496ed980de936e2f3cebcd3a"
@@ -592,10 +592,10 @@ in
       sources."dotenv-17.4.2"
       sources."effect-3.20.0"
       sources."empathic-2.0.0"
-      sources."exsolve-1.2.0"
+      sources."exsolve-1.3.1"
       sources."fast-check-3.23.2"
       sources."fs-extra-11.3.0"
-      sources."giget-3.3.1"
+      sources."giget-3.3.2"
       sources."graceful-fs-4.2.12"
       sources."jiti-2.7.0"
       sources."js-levenshtein-1.1.6"
@@ -642,7 +642,7 @@ in
     dependencies = [
       sources."@babel/helper-string-parser-7.29.17"
       sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.18"
+      sources."@babel/parser-7.29.19"
       sources."@babel/types-7.29.18"
       sources."@prisma/config-7.9.0-dev.4"
       sources."@prisma/prisma-schema-wasm-7.8.0-6.3c6e192761c0362d496ed980de936e2f3cebcd3a"
@@ -658,10 +658,10 @@ in
       sources."dotenv-17.4.2"
       sources."effect-3.20.0"
       sources."empathic-2.0.0"
-      sources."exsolve-1.2.0"
+      sources."exsolve-1.3.1"
       sources."fast-check-3.23.2"
       sources."fs-extra-11.3.0"
-      sources."giget-3.3.1"
+      sources."giget-3.3.2"
       sources."graceful-fs-4.2.12"
       sources."jiti-2.7.0"
       sources."js-levenshtein-1.1.6"
@@ -708,7 +708,7 @@ in
     dependencies = [
       sources."@babel/helper-string-parser-7.29.17"
       sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.18"
+      sources."@babel/parser-7.29.19"
       sources."@babel/types-7.29.18"
       sources."@prisma/config-6.19.0-dev.10"
       sources."@prisma/prisma-schema-wasm-6.19.0-26.2ba551f319ab1df4bc874a89965d8b3641056773"
@@ -726,7 +726,7 @@ in
       sources."dotenv-16.6.1"
       sources."effect-3.18.4"
       sources."empathic-2.0.0"
-      sources."exsolve-1.2.0"
+      sources."exsolve-1.3.1"
       sources."fast-check-3.23.2"
       sources."fs-extra-11.3.0"
       sources."giget-2.0.0"
