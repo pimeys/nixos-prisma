@@ -4,40 +4,40 @@
 
 let
   sources = {
-    "@babel/helper-string-parser-7.29.17" = {
+    "@babel/helper-string-parser-7.29.20" = {
       name = "_at_babel_slash_helper-string-parser";
       packageName = "@babel/helper-string-parser";
-      version = "7.29.17";
+      version = "7.29.20";
       src = fetchurl {
-        url = "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz";
-        sha512 = "iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==";
+        url = "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz";
+        sha512 = "sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==";
       };
     };
-    "@babel/helper-validator-identifier-7.29.17" = {
+    "@babel/helper-validator-identifier-7.29.20" = {
       name = "_at_babel_slash_helper-validator-identifier";
       packageName = "@babel/helper-validator-identifier";
-      version = "7.29.17";
+      version = "7.29.20";
       src = fetchurl {
-        url = "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz";
-        sha512 = "AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==";
+        url = "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz";
+        sha512 = "k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==";
       };
     };
-    "@babel/parser-7.29.19" = {
+    "@babel/parser-7.29.20" = {
       name = "_at_babel_slash_parser";
       packageName = "@babel/parser";
-      version = "7.29.19";
+      version = "7.29.20";
       src = fetchurl {
-        url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.19.tgz";
-        sha512 = "zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==";
+        url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.20.tgz";
+        sha512 = "hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==";
       };
     };
-    "@babel/types-7.29.18" = {
+    "@babel/types-7.29.20" = {
       name = "_at_babel_slash_types";
       packageName = "@babel/types";
-      version = "7.29.18";
+      version = "7.29.20";
       src = fetchurl {
-        url = "https://registry.npmjs.org/@babel/types/-/types-7.29.18.tgz";
-        sha512 = "mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==";
+        url = "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz";
+        sha512 = "Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==";
       };
     };
     "@prisma/config-6.19.0-dev.10" = {
@@ -574,10 +574,10 @@ in
       sha512 = "3ATe7MSnR4mFBCaiDyvNDrjWtfbz15y0guzGQ8oXOzJDBnHE4AzVxGobP7PgrWxsqry1CCY0x7/FfExZzAHKAA==";
     };
     dependencies = [
-      sources."@babel/helper-string-parser-7.29.17"
-      sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.19"
-      sources."@babel/types-7.29.18"
+      sources."@babel/helper-string-parser-7.29.20"
+      sources."@babel/helper-validator-identifier-7.29.20"
+      sources."@babel/parser-7.29.20"
+      sources."@babel/types-7.29.20"
       sources."@prisma/config-7.9.0-dev.4"
       sources."@prisma/prisma-schema-wasm-7.8.0-6.3c6e192761c0362d496ed980de936e2f3cebcd3a"
       sources."@prisma/schema-files-loader-7.9.0-dev.4"
@@ -640,10 +640,10 @@ in
       sha512 = "xziTdv+Vf2HBkLl6OTsfkEWq4s/xH1MLwUdOZP1ylfgQS2t3rkw0u4FxVU6d9iYKcSy479A/ow3ehfjGC6gZZQ==";
     };
     dependencies = [
-      sources."@babel/helper-string-parser-7.29.17"
-      sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.19"
-      sources."@babel/types-7.29.18"
+      sources."@babel/helper-string-parser-7.29.20"
+      sources."@babel/helper-validator-identifier-7.29.20"
+      sources."@babel/parser-7.29.20"
+      sources."@babel/types-7.29.20"
       sources."@prisma/config-7.9.0-dev.4"
       sources."@prisma/prisma-schema-wasm-7.8.0-6.3c6e192761c0362d496ed980de936e2f3cebcd3a"
       sources."@prisma/schema-files-loader-7.9.0-dev.4"
@@ -706,10 +706,10 @@ in
       sha512 = "3I5HiyEv5svyn5wZ+DJ0+Ht+mVVl58Q+YWzpCurZwi2QGDqAaD7vty4LDJ65iFWUMfQdFrQlSP0uZGOfrIngZw==";
     };
     dependencies = [
-      sources."@babel/helper-string-parser-7.29.17"
-      sources."@babel/helper-validator-identifier-7.29.17"
-      sources."@babel/parser-7.29.19"
-      sources."@babel/types-7.29.18"
+      sources."@babel/helper-string-parser-7.29.20"
+      sources."@babel/helper-validator-identifier-7.29.20"
+      sources."@babel/parser-7.29.20"
+      sources."@babel/types-7.29.20"
       sources."@prisma/config-6.19.0-dev.10"
       sources."@prisma/prisma-schema-wasm-6.19.0-26.2ba551f319ab1df4bc874a89965d8b3641056773"
       sources."@prisma/schema-files-loader-6.19.0-dev.10"
