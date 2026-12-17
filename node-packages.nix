@@ -634,10 +634,10 @@ in
   "@prisma/language-server-dev" = nodeEnv.buildNodePackage {
     name = "_at_prisma_slash_language-server";
     packageName = "@prisma/language-server";
-    version = "31.12.17";
+    version = "31.13.1";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@prisma/language-server/-/language-server-31.12.17.tgz";
-      sha512 = "xziTdv+Vf2HBkLl6OTsfkEWq4s/xH1MLwUdOZP1ylfgQS2t3rkw0u4FxVU6d9iYKcSy479A/ow3ehfjGC6gZZQ==";
+      url = "https://registry.npmjs.org/@prisma/language-server/-/language-server-31.13.1.tgz";
+      sha512 = "NJkh3yO9VaQb4P6VmIyvyBtnPfTeja0qXytIfJ+qYci0x3I6NM6A82zAbJNh+yXsxKcNftU0FKB6PYAA69Gn9Q==";
     };
     dependencies = [
       sources."@babel/helper-string-parser-7.29.20"
